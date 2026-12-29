@@ -53,7 +53,7 @@ def most_common_word(text: str) -> str | None:
             max_count = count
             founded_word = word
 
-        return founded_word
+    return founded_word
 
 def last_messages(history: list[str], n: int = 5) -> list[str]:
     """9. Return the last n items. If n is 0, return an empty list.
@@ -61,9 +61,8 @@ def last_messages(history: list[str], n: int = 5) -> list[str]:
     last_messages(["a", "b", "c"], 2)  ->  ["b", "c"]
     last_messages(["a", "b", "c"], 0)  ->  []
     """
-    if n == 0: return []
+    if n <= 0: return []
     return history[-n:]
-
 
 
 # ---------------- PART 2: new, we will do these together ----------------
@@ -75,8 +74,6 @@ def group_by_shop(receipts: list[dict]) -> dict[str, list[dict]]:
     Two receipts from Bravo and one from Araz give a dictionary with
     the key "Bravo" (a list of 2 receipts) and the key "Araz" (a list of 1).
     """
-    if not receipts : return 0
-
     groups: dict[str, list[dict]] = {}
     for receipt in receipts:
         shop:str = receipt['shop']

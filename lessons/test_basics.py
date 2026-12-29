@@ -63,3 +63,10 @@ def test_10_format_message():
     assert b.format_message("user", "Hi", shout=True) == "user: HI"
     with pytest.raises(TypeError):
         b.format_message("user", "Hi", True)
+
+def test_11_most_common_is_not_first():
+    assert b.most_common_word("milk tea tea") == "tea"
+
+def test_12_no_receipts():
+    assert b.group_by_shop([]) == {}
+    assert b.spend_by_shop([]) == {}
