@@ -70,3 +70,7 @@ def test_11_most_common_is_not_first():
 def test_12_no_receipts():
     assert b.group_by_shop([]) == {}
     assert b.spend_by_shop([]) == {}
+
+def test_13_chunk_other_sizes():
+    assert b.chunk([1, 2, 3, 4, 5, 6], 3) == [[1, 2, 3], [4, 5, 6]]
+    assert b.chunk([1, 2, 3], 1) == [[1], [2], [3]]

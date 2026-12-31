@@ -105,12 +105,24 @@ def truncate(text: str, limit: int = 20, suffix: str = "...") -> str:
     truncate("hello world", limit=8)  ->  "hello..."
     """
 
+    current_word_length = len(text)
+    max_limit = limit - len(suffix)
+
+    if(current_word_length <= limit): return text
+    return  f'{text[:max_limit]}{suffix}'
 
 def chunk(items: list, size: int) -> list[list]:
     """8. Split a list into groups of size. Raise ValueError if size is below 1.
 
     chunk([1, 2, 3, 4, 5], 2)  ->  [[1, 2], [3, 4], [5]]
     """
+    if size < 1:
+        raise ValueError("size must be at least 1")
+
+    groups = []
+    for start in range(0, len(items), size):
+        groups.append(items[start: start+size])
+    return groups
 
 
 def format_message(role: str, content: str, *, shout: bool = False) -> str:
@@ -119,3 +131,8 @@ def format_message(role: str, content: str, *, shout: bool = False) -> str:
     format_message("user", "Hi")              ->  "user: Hi"
     format_message("user", "Hi", shout=True)  ->  "user: HI"
     """
+    last_content = content
+    if shout: 
+       last_content = content.upper()
+    return f"{role}: {last_content}"
+
