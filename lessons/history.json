@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "RAG nədir?"
+  },
+  {
+    "role": "assistant",
+    "content": "Sənədlərdən cavab tapmaq üsuludur."
+  }
+]

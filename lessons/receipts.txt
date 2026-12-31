@@ -1,0 +1,5 @@
+Bravo;12.5
+Araz;abc
+Bravo;7.5
+Murad
+Araz;4
