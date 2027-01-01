@@ -7,7 +7,9 @@ authors = [
     { name = "Thisisyusub", email = "kyusubov@azercell.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "httpx>=0.29.0",
+]
 
 [project.scripts]
 ai-nights = "ai_nights:main"
