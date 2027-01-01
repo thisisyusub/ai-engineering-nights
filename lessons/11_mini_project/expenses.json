@@ -1,0 +1,14 @@
+[
+  {
+    "category": "coffee",
+    "amount": 4.5
+  },
+  {
+    "category": "taxi",
+    "amount": 6.0
+  },
+  {
+    "category": "coffee",
+    "amount": 3.0
+  }
+]
